@@ -22,7 +22,7 @@ PLIST="$HERE/Info.plist"
 DEST_DIR="${DAWN_HELPER_DIR:-${XDG_DATA_HOME:-$HOME/.local/share}/dawn}"
 DEST="$DEST_DIR/dawn-audiotap"
 ASSET="dawn-audiotap-macos-universal"
-# dawn passes its own version; the helper for v1.8.1 is published with the v1.8.1 release.
+# dawn passes its own version; the helper for v1.9.0 is published with the v1.9.0 release.
 URL="${DAWN_HELPER_URL:-}"
 if [ -z "$URL" ] && [ -n "${DAWN_VERSION:-}" ]; then
   URL="https://github.com/miron302/dawn-cli/releases/download/v$DAWN_VERSION/$ASSET"

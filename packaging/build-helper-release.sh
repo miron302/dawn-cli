@@ -5,7 +5,7 @@
 #   packaging/build-helper-release.sh
 #
 # Output (in dist/):  dawn-audiotap-macos-universal   dawn-audiotap-macos-universal.sha256
-# Attach both files to the GitHub release for the same version (v1.8.1 for dawn 1.8.1).
+# Attach both files to the GitHub release for the same version (v1.9.0 for dawn 1.9.0).
 # The GitHub Action in .github/workflows/helper.yml does all of this when you push a version tag.
 # Needs a Mac with Apple's Command Line Tools. The Intel half is cross-built, so any Mac will do.
 

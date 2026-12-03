@@ -1,5 +1,5 @@
 # Builds dawn's macOS audio helper and attaches it to the GitHub release, so Mac users can download it
-# instead of compiling it. Runs when you push a version tag (git tag v1.8.1 && git push origin v1.8.1),
+# instead of compiling it. Runs when you push a version tag (git tag v1.9.0 && git push origin v1.9.0),
 # or by hand from the Actions tab (the build is then kept as a downloadable artifact only).
 name: Build macOS audio helper
 

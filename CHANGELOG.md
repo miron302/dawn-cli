@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.8.1
+## 1.9.0
 
 - **The macOS audio visualiser no longer needs BlackHole (or any virtual audio device).** dawn now ships its own small helper, `dawn-audiotap`, that listens to the sound your Mac is playing through Apple's Core Audio tap (macOS 14.2 and newer). No paid software, no Multi-Output Device, and your volume keys keep working.
 - **macOS no longer needs a package manager** when the Mac already has Python 3.9+ (Apple's Command Line Tools include it). `install.sh` then installs dawn into a private environment (`~/.local/share/dawn/venv`) and links `dawn` into `~/.local/bin`, with no Homebrew, MacPorts, `pipx` or even `git` (it downloads the GitHub archive instead). `--light` forces this, `--brew` / `--macports` force the package-manager route, and without a usable Python it falls back to Homebrew (Apple Silicon) or MacPorts (Intel) as before.

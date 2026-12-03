@@ -413,10 +413,10 @@ Pure Python 3.9+, standard library only (the macOS audio helper is the one small
 
 ### Publishing the macOS helper with a release
 
-The prebuilt helper is one file that runs on Apple Silicon and Intel Macs. It has to be attached to **every** GitHub release, named exactly `dawn-audiotap-macos-universal`, together with `dawn-audiotap-macos-universal.sha256` (users of version 1.8.1 download it from the `v1.8.1` release).
+The prebuilt helper is one file that runs on Apple Silicon and Intel Macs. It has to be attached to **every** GitHub release, named exactly `dawn-audiotap-macos-universal`, together with `dawn-audiotap-macos-universal.sha256` (users of version 1.9.0 download it from the `v1.9.0` release).
 
-- **Automatic:** push a version tag (`git tag v1.8.1 && git push origin v1.8.1`). The GitHub Action in `.github/workflows/helper.yml` builds it on a Mac runner and attaches both files, creating the release if it doesn't exist yet. You can also start it by hand from the Actions tab.
-- **By hand:** on a Mac with the Command Line Tools run `packaging/build-helper-release.sh`, then upload the two files in `dist/` to the release (`gh release upload v1.8.1 dist/dawn-audiotap-macos-universal dist/dawn-audiotap-macos-universal.sha256`).
+- **Automatic:** push a version tag (`git tag v1.9.0 && git push origin v1.9.0`). The GitHub Action in `.github/workflows/helper.yml` builds it on a Mac runner and attaches both files, creating the release if it doesn't exist yet. You can also start it by hand from the Actions tab.
+- **By hand:** on a Mac with the Command Line Tools run `packaging/build-helper-release.sh`, then upload the two files in `dist/` to the release (`gh release upload v1.9.0 dist/dawn-audiotap-macos-universal dist/dawn-audiotap-macos-universal.sha256`).
 
 Until a version's helper is published, `dawn --setup-helper` falls back to building from source, so nothing breaks, it just needs the Command Line Tools.
 
